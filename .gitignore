@@ -3,3 +3,6 @@
 appu images.jpg
 # The original simple one-page version, superseded by index.html
 happy-birthday-apeksha.html
+
+# Wrangler local state
+.wrangler/
